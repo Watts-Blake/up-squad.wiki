@@ -93,46 +93,41 @@
   - the amount of people in the group
   - the groups details
 
-### As a logged in user, I would like a click a button that will display an event
+### As a logged in user, I would like to be able to read information about groups from their page
 
 #### ACCEPTANCE CRITERIA:
 
-- I should be able to read my:
+- I would like to click a button that takes me to the group page
+- On that group page i would like to see:
 
-  - All of the event details including the venue address
-  - amount of people who have rsvp'd to the event
-  - the people who have rsvp'd to the event
+  - the groups name
+  - the groups type
+  - the groups details
+  - the amount of people in the group
+  - the names members within that group
 
-  ### As a logged in user I want to be able to create an event
-
-#### Acceptance Criteria
-
-- I should be able click a button that will display a form with the following inputs:
-  - name of the event
-  - type of event
-  - venue name 
-  - date of the event
-  - capacity of the event
-
-  ### As a logged in user I want to be able to click a button on the event page that will allow me to update an event that i am hosting
+  ### As a logged in user I want to be able to create a group
 
 #### Acceptance Criteria
 
-- I should be able click a button that will display a form with the following inputs: 
-  - name of the event
-  - type of event
-  - venue name 
-  - date of the event
-  - capacity of the event
+- I should be able click a button from anywhere on the website that will display a form with the following inputs:
+  - name of the group
+  - type of group
+  - group details
 
-
-  ### As a logged in user I want to be able to delete an event that i am hosting from the event page
+  ### As a logged in user and owner of a group I want to be able to update my groups information
 
 #### Acceptance Criteria
 
-- I should be able click a button that will delete an event
-  - that button should pop up with a confirmation window that has a clickable button to confirm i want to delete my event
-  - if that confirmation button is clicked it should delete all information about the event
- 
+- I should be able click a button on my groups page that will display a form with the following inputs:
+  - name of the group
+  - type of group
+  - group details
+- I should be able to click a button that will save my updated groups information
 
- 
+ ### As a logged in user and owner of a group I want to be able to delete my group
+
+#### Acceptance Criteria
+
+- I should be able click a button on my groups page that will display a will display a confirmation window.
+  - that window will display a button that upon clicked will delete my group
