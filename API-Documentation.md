@@ -15,6 +15,8 @@
 ## api/events/:eventId/rsvp
 * GET get all rsvp'd users of an event
 * POST allows a user to rsvp to an event
+
+## api/events/:eventId/:userId
 * DELETE deletes a users rsvp instance to an event 
 
 ## api/groups
