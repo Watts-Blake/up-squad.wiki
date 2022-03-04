@@ -162,7 +162,7 @@
 - I would like to click a button that will render a window with a button asking me to confirm leaving this group
 - after clicking that button i would like to be removed from tha group.
 
-## 5. Join Groups
+## 6. Search
 
 ---
 
