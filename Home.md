@@ -7,3 +7,5 @@ Please click a link below to see more information!
 [API Routes](https://github.com/Watts-Blake/up-squad/wiki/API-Documentation)
 
 [MVP Feature List](https://github.com/Watts-Blake/up-squad/wiki/MVP-Feature-List)
+
+[User Stories](https://github.com/Watts-Blake/up-squad/wiki/User-Stories)
