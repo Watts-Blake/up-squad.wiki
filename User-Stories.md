@@ -2,7 +2,7 @@
 
 ---
 
-### As an anonymous user, I would like a click a button that will display an event
+### As an anonymous user, I would like a click a button that will render an event
 
 #### ACCEPTANCE CRITERIA:
 
@@ -12,7 +12,7 @@
   - The Event Details besides the address of the events venue
   - amount of people rsvp'd to that event
 
-### As a logged in user, I would like a click a button that will display an event
+### As a logged in user, I would like a click a button that will render an event
 
 #### ACCEPTANCE CRITERIA:
 
@@ -26,7 +26,7 @@
 
 #### Acceptance Criteria
 
-- I should be able click a button that will display a form with the following inputs:
+- I should be able click a button that will render a form with the following inputs:
   - name of the event
   - type of event
   - venue name 
@@ -37,7 +37,7 @@
 
 #### Acceptance Criteria
 
-- I should be able click a button that will display a form with the following inputs: 
+- I should be able click a button that will render a form with the following inputs: 
   - name of the event
   - type of event
   - venue name 
@@ -110,7 +110,7 @@
 
 #### Acceptance Criteria
 
-- I should be able click a button from anywhere on the website that will display a form with the following inputs:
+- I should be able click a button from anywhere on the website that will render a form with the following inputs:
   - name of the group
   - type of group
   - group details
@@ -119,7 +119,7 @@
 
 #### Acceptance Criteria
 
-- I should be able click a button on my groups page that will display a form with the following inputs:
+- I should be able click a button on my groups page that will render form with the following inputs:
   - name of the group
   - type of group
   - group details
@@ -129,5 +129,47 @@
 
 #### Acceptance Criteria
 
-- I should be able click a button on my groups page that will display a will display a confirmation window.
-  - that window will display a button that upon clicked will delete my group
+- I should be able click a button on my groups page that will render a confirmation window.
+  - that window will render a button that upon clicked will delete my group
+
+## 4. Calendar
+
+---
+
+### As an anonymous user, I would like to be able to read calendar information about a groups events from their page
+
+#### ACCEPTANCE CRITERIA:
+
+- I would like to click a calendar on each group page that holds a calendar of their events
+- That calendar should have clickable buttons for it events
+- When those buttons are clicked i would like it to render the correlated events page
+
+## 5. Join Groups
+
+---
+
+### As a logged in user, I would like to be able to have a button on a groups page that will allow me to join their group.
+
+#### ACCEPTANCE CRITERIA:
+
+- I would like to click a button that will add to that group 
+- after joining the group i can now see who is all in that group
+
+### As a logged in user, I would like to be able to have a button on a groups page that will allow me to leave their group.
+
+#### ACCEPTANCE CRITERIA:
+
+- I would like to click a button that will render a window with a button asking me to confirm leaving this group
+- after clicking that button i would like to be removed from tha group.
+
+## 5. Join Groups
+
+---
+
+### As an anonymous user, I would like to be able to have a search bar that is accesible anywher on the website that will allow me to search for events, or groups by location or group details
+
+#### ACCEPTANCE CRITERIA:
+
+- I would like to be able to type a query into an input bar 
+- after pressing enter or clicking the search button i would like the website to render the search results in a modal.
+- those search results should be clickable and be able to render the associated content.
