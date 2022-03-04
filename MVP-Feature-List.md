@@ -29,34 +29,23 @@
 ***
 ## 4. Groups
 ### All users can
-* Read view groups and group 
+* Read view groups and specfic group 
 
 ### Logged in users can
-*
+* Create a group
+* Update their group
+* Delete their group
 ***
-## 5. [BONUS] Up-Votes for Posts
+## 5. Calendar 
 ### All users can
-* Read the amount of up-votes on a song post
-
-### Logged in users can
-* Up-vote a song post
-* Remove their up-vote from a song post
+* Read the calendar for a group
 ***
-## 6. [BONUS] Up-Votes for Comments
-### All users can
-* Read the amount of up-votes on a comment
-
+## 6. Join Groups
 ### Logged in users can
-* Up-vote a comment
-* Remove their up-vote from a comment
-
-
-
-<!-- ## 5. [BONUS] SONG GENRES (Collections)
+* Create join a group
+* Delete leave a group
+***
+## 7. Search 
 ### All users can
-* Read the Genre of a song post and look through song posts of a certain genre (collection)
+* search by location, event name, or group name/description
 
-### Logged in users can
-* Create a genre (collection) for types of music discussions
-* Update the genre tag they have created
-* Delete the genre (collection) of discussions they have made -->
