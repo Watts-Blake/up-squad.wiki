@@ -30,6 +30,9 @@
 ## 4. Groups
 ### All users can
 * Read view groups and group 
+
+### Logged in users can
+*
 ***
 ## 5. [BONUS] Up-Votes for Posts
 ### All users can
